@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping make **Vibe Coder's Survival Guide** better. This is a content project — Markdown, no build step — so contributing is mostly writing clearly and keeping the opinion consistent.
+Thanks for helping make **Vibe Coder's Survival Guide** better. This is a content project written in Markdown, and only the website has a build step, so contributing is mostly writing clearly and keeping the opinion consistent.
 
 ## Ways to contribute
 
@@ -13,7 +13,7 @@ For anything bigger than a fix (a new page, reworking a stack, changing a defaul
 
 ## The opinion (read this before suggesting picks)
 
-This guide gives **one default pick per job, not a menu.** That's the whole point — beginners don't need ten options, they need a good first choice. Picks follow three rules, in order:
+This guide gives **one default pick per job, not a menu.** That's the whole point — beginners don't need ten options, they need a good first choice. One rule comes first: [buy or glue, don't build](./buy-dont-build.md). After that, picks follow three rules, in order:
 
 1. **AI-friendly** — popular, well-documented tools that AI assistants handle well.
 2. **Beginner-friendly** — gentle learning curve, great docs, big community.
@@ -40,7 +40,21 @@ To replace or add a default pick, your proposal should show the new tool wins on
 1. Fork the repo and create a branch (`fix/typo-in-backend`, `content/add-testing-page`).
 2. Make your edit. Check that links resolve and Markdown renders (GitHub's preview is enough).
 3. Commit with a clear message. We use [Conventional Commits](https://www.conventionalcommits.org/): `docs: fix broken link on web page`, `content: add default pick for testing`.
-4. Open a pull request describing **what changed and why** — and for a pick change, how it meets the three rules.
+4. Open a pull request against `main` describing **what changed and why** — and for a pick change, how it meets the three rules.
+
+A merged change isn't online yet. The site publishes from the `docs` branch, so a maintainer commits the same change there.
+
+## Running the site locally
+
+You only need this to change the site itself, or to see a page as readers will. You need Node.js 22, and pnpm 10: the install fails with pnpm 11. Run these in a clone of this repository, because a fork usually copies only `main`:
+
+```bash
+git switch docs
+npx pnpm@10 install
+npx pnpm@10 docs:dev
+```
+
+To check that the site builds, run `npx pnpm@10 docs:build`. It fails on a link to a page that doesn't exist, but not on a link to a missing heading.
 
 ## Questions
 
