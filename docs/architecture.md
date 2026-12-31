@@ -31,6 +31,8 @@ Paths marked * exist only on the `docs` branch.
 
 A new page is published as soon as its file is on `docs`, but readers only find it once it is in the sidebar in `.vitepress/config.ts`. The README's index and the cards in `index.md` are also kept by hand.
 
+Page addresses such as `/web` and `/buy-dont-build` are linked from outside this repository, and AI agents are told to read them. Renaming a page breaks those links.
+
 ## How data moves
 
 **Publishing a change**

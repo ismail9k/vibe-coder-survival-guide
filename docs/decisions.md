@@ -9,10 +9,15 @@ Two early specs were deleted from the repository. Where one is the source, the c
 - **Source:** Conversation on 2026-12-31. See `buy-dont-build.md`.
 - **Replaced by:** Nothing
 
-## 2026-12-31: The guide points to vinext for running Next.js on Cloudflare
-- **Why:** Cloudflare recommends it for Next.js. It is still in beta, and the guide says so.
+## 2026-12-31: The guide links to Cloudflare's Next.js guide and doesn't name a setup tool
+- **Why:** The guide recommends popular, proven tools, and vinext is new. Its own FAQ says it is not yet battle-tested. Cloudflare's guide also stays current when the tool changes.
 - **Source:** Conversation on 2026-12-31. See `web.md`.
 - **Replaced by:** Nothing
+
+## 2026-12-31: The guide points to vinext for running Next.js on Cloudflare
+- **Why:** Cloudflare recommends it for Next.js.
+- **Source:** Commit [5474855](https://github.com/ismail9k/vibe-coder-survival-guide/commit/5474855)
+- **Replaced by:** 2026-12-31, the guide links to Cloudflare's Next.js guide and doesn't name a setup tool
 
 ## 2026-12-31: The guide names Claude models without version numbers
 - **Why:** Version numbers go out of date. The page links to Anthropic's list of current models instead.

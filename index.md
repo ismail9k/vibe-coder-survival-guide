@@ -27,7 +27,7 @@ features:
     details: The default mobile stack for shipping to phones.
     link: /mobile
   - title: Backend
-    details: The default backend and API stack.
+    details: The default backend, database and API stack.
     link: /backend
   - title: AI Apps
     details: The default stack for building LLM-powered apps.

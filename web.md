@@ -14,7 +14,7 @@ Read the [Universal Toolbelt](./universal-toolbelt.md) first — these are the p
 | [ORM](./glossary.md#orm) | Drizzle | Talk to Postgres in TypeScript with full autocomplete and type-safe queries. | Write raw SQL strings by hand and find typos only when a query fails in production. | [Drizzle docs](https://orm.drizzle.team/docs/overview) |
 | [Auth](./glossary.md#auth) | Clerk | Drop-in sign-in, sign-up, and user management with a free tier — the part that's dangerous to DIY. | Hand-roll password hashing and sessions and risk leaking everyone's accounts. | [Clerk docs](https://clerk.com/docs) |
 | Validation | Zod | Validate forms and API input in TypeScript, with types inferred automatically. | Trust user input, write fragile manual checks, and let bad data reach your database. | [Zod docs](https://zod.dev) |
-| Hosting | Cloudflare | Runs your Next.js app on a global edge network with a generous free tier. Set it up with vinext, the tool Cloudflare recommends for Next.js (still in beta). | Manually configure and babysit a server every time you ship a change. | [Cloudflare Next.js guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/) |
+| Hosting | Cloudflare | Runs your Next.js app on a global edge network with a generous free tier. Set it up with Cloudflare's Next.js guide, because a few Next.js features don't work there yet. | Manually configure and babysit a server every time you ship a change. | [Cloudflare Next.js guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/) |
 
 ## Don't bother yet
 
