@@ -2,7 +2,7 @@
 
 The single biggest time sink for someone shipping with AI isn't writing the feature that makes their project special — it's rebuilding the plumbing every project needs. Auth. Payments. Image hosting. Email. An affiliate program. Scaling.
 
-All of it is a **solved problem**. Someone runs it as a service, on a free tier, with better security and uptime than you'll manage alone. So the rule is simple:
+All of it is a **solved problem**. Someone runs it as a service, usually with a free tier, and with better security and uptime than you'll manage alone. So the rule is simple:
 
 > **Use what already exists. Build it yourself only when you've actually hit a wall the service can't clear — never before.**
 
@@ -17,7 +17,7 @@ Read the [Universal Toolbelt](./universal-toolbelt.md) first — some of these (
 | Job | Use this instead | Why you don't build it | Link |
 |-----|------------------|------------------------|------|
 | [Auth](./glossary.md#auth) & logins | Clerk | Sessions, social login, and password resets are a security minefield — one mistake leaks accounts. | [Clerk docs](https://clerk.com/docs) |
-| Payments & subscriptions | Stripe (Lemon Squeezy / Polar to handle sales tax for you) | Handling cards yourself means PCI compliance; a merchant-of-record also files your taxes. | [Stripe docs](https://docs.stripe.com) |
+| Payments & subscriptions | Stripe (Polar to handle sales tax for you) | Handling cards yourself means PCI compliance; a merchant-of-record also files your taxes. | [Stripe docs](https://docs.stripe.com) |
 | Image & file uploads | UploadThing (Cloudinary when you need resizing/transforms) | Hosting, [CDN](./glossary.md#cdn) delivery, and resizing images yourself burns storage, bandwidth, and a weekend. | [UploadThing docs](https://docs.uploadthing.com) |
 | Affiliate / referral program | Rewardful (or Tolt) | Tracking referrals and paying out commissions is a whole accounting system — plug one into Stripe instead. | [Rewardful](https://www.rewardful.com) |
 | Transactional email | Resend | Running a mail server means fighting spam filters forever; deliverability is someone's full-time job. | [Resend docs](https://resend.com/docs) |

@@ -36,6 +36,6 @@ features:
     details: A leveled, ordered route from fundamentals to shipping.
     link: /learning-path
   - title: Glossary
-    details: Plain-language definitions for every bit of jargon in the guide.
+    details: Plain-language definitions for the main terms in the guide.
     link: /glossary
 ---

@@ -1,4 +1,4 @@
-docs/**
+docs/superpowers/
 node_modules/
 .vitepress/dist/
 .vitepress/cache/
