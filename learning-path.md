@@ -8,7 +8,7 @@ If a term is unfamiliar, check the [glossary](./glossary.md).
 
 **Goal:** understand the ground everything else stands on, and get comfortable in the terminal.
 
-Learn: how the web works (browser → server → response), the terminal / [CLI](./glossary.md#cli) basics, [Git + GitHub](./glossary.md#git--github), HTML & CSS, and JavaScript moving into [TypeScript](./glossary.md#type-checker--typescript).
+Learn: how the web works (browser → server → response), the terminal / [CLI](./glossary.md#cli) basics, [Git + GitHub](./glossary.md#git--github), HTML & CSS, and JavaScript.
 
 Resource: [The Odin Project — Foundations](https://www.theodinproject.com/paths/foundations) (free, covers the web, command line, Git, HTML/CSS, and JavaScript end to end).
 
@@ -16,9 +16,9 @@ Resource: [The Odin Project — Foundations](https://www.theodinproject.com/path
 
 **Goal:** get a real, live URL on the internet as fast as possible. Nothing motivates like a thing that exists.
 
-Learn: [Next.js](./web.md) + [Tailwind CSS](./web.md), then [deploy](./glossary.md#deployment) to [Cloudflare](./universal-toolbelt.md).
+Learn: [TypeScript](./glossary.md#type-checker--typescript), React, and [Next.js](./web.md) + [Tailwind CSS](./web.md), then [deploy](./glossary.md#deployment) to [Cloudflare](./web.md).
 
-Resource: [Next.js Learn course](https://nextjs.org/learn) (free, official, builds and deploys a real app).
+Resource: [Next.js Learn](https://nextjs.org/learn) (free, official). Do its React Foundations course first, then the dashboard course, which builds and deploys a real app in TypeScript. The dashboard course uses Vercel and NextAuth; for your own project, use this guide's picks, Cloudflare and Clerk.
 
 ## Level 2 — Make it real
 
@@ -45,4 +45,4 @@ Pick a branch:
 - **AI apps** → [AI SDK + Claude](./ai-apps.md) — add a model call to a web app.
 - **Backend** → [Hono](./backend.md) — build a standalone API when Next.js routes aren't enough.
 
-Resource: open the [domain page](/) for your chosen branch and build one small project end to end.
+Resource: open the page linked in your chosen branch and build one small project end to end.

@@ -27,7 +27,7 @@ features:
     details: The default mobile stack for shipping to phones.
     link: /mobile
   - title: Backend
-    details: The default backend and API stack.
+    details: The default backend, database and API stack.
     link: /backend
   - title: AI Apps
     details: The default stack for building LLM-powered apps.
@@ -36,6 +36,6 @@ features:
     details: A leveled, ordered route from fundamentals to shipping.
     link: /learning-path
   - title: Glossary
-    details: Plain-language definitions for every bit of jargon in the guide.
+    details: Plain-language definitions for the main terms in the guide.
     link: /glossary
 ---
